@@ -4,6 +4,12 @@
 
 导入自己的书籍，按系列整理分卷，在横排或竖排中阅读；也可以新建作品，管理章节、人物与伏笔。核心阅读、写作和本机词库查词无需联网，不要求注册本应用账户。
 
+## 下载
+
+- [Android 安装包 v1.12.19](https://github.com/evoke-star/ranobe-koubou/releases/download/v1.12.19/RanobeKoubou-1.12.19-Android.apk)
+- [v1.12.19 对应源码](https://github.com/evoke-star/ranobe-koubou/releases/download/v1.12.19/RanobeKoubou-1.12.19-Source.zip)
+- [全部发布与更新说明](https://github.com/evoke-star/ranobe-koubou/releases)
+
 ## 功能一览
 
 | 模块 | 可以做什么 |
