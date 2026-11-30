@@ -26,3 +26,7 @@ AI 密钥随设置保存在本机；当前 JSON 全量备份包含设置，因�
 - [MyMemory](https://mymemory.translated.net/)
 - [Jisho](https://jisho.org/)
 - [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+## API 密钥的保管与责任
+
+请妥善保管您的 API 密钥。开发者端不收集或托管密钥；密钥随设置保存在您的设备上，并在您主动调用 AI 功能或测试连接时发送至您配置的服务地址。全量备份可能包含密钥，请勿公开分享。请自行核实接口地址并管理密钥权限、额度及撤销；发现泄露时及时在服务商处撤销或更换。本应用不提供密钥托管或安全担保；在适用法律允许的范围内，因用户保管不当、错误配置、设备环境或第三方服务原因造成的密钥泄露、盗用及费用损失，由使用者自行承担。本声明不排除或限制依法不得免除的责任与用户权利。
