@@ -1,0 +1,32 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-11-29",
+  "purpose": "通用缺省封面；工具辅助插画，不是小说正文或现有动漫官方封面",
+  "size": [
+    1024,
+    1536
+  ],
+  "assets": [
+    {
+      "file": "src/assets/covers/window.png",
+      "savedPath": "C:\\Users\\iris\\Documents\\Codex\\2026-11-27\\windows-1-6-5-react-ts\\work\\android-home\\writing-studio\\src\\assets\\covers\\window.png",
+      "sha256": "8ce91536e60a9da1dd889f449c2d0525779684c1848bfd04218807370267abc7",
+      "bytes": 2660298,
+      "prompt": "Use case: illustration-story. Asset type: a standalone front-cover illustration for a generic original light novel, vertical 2:3 portrait, full bleed. Japanese anime print-illustration aesthetic with deliberate fine ink drawing, flat cel-shaded forms and restrained hand-painted texture. Clear believable perspective, ordinary details, natural proportions. Quiet editorial composition and modest colors, designed to remain legible as a tiny book cover. No writing, no letters, no numbers, no logo, no border, no watermark. No existing anime characters, no copied IP. Avoid glossy plastic rendering, photorealism, elaborate glowing effects, floating symbols, repeated flowers, synthetic gradients, ornate frames, and AI-poster visual clutter. Reserve a calm, low-detail upper quarter for a book title to be added by application code, but fill it naturally with the scene rather than a blank text box. An open classroom window after school, a simple wooden desk with a closed notebook in the lower foreground; a small original student with short dark hair seen from behind near the window, looking at a quiet town and summer clouds. Muted sage, soft ivory, charcoal, a little sky blue. A warm, thoughtful everyday moment. Single scene, no montage."
+    },
+    {
+      "file": "src/assets/covers/station.png",
+      "savedPath": "C:\\Users\\iris\\Documents\\Codex\\2026-11-27\\windows-1-6-5-react-ts\\work\\android-home\\writing-studio\\src\\assets\\covers\\station.png",
+      "sha256": "c6fbc98832554126d86b6853c5cc8c6a590720f13a9fe7b1e6e7cadec78b90e7",
+      "bytes": 2339703,
+      "prompt": "Use case: illustration-story. Asset type: a standalone front-cover illustration for a generic original light novel, vertical 2:3 portrait, full bleed. Japanese anime print-illustration aesthetic with deliberate fine ink drawing, flat cel-shaded forms and restrained hand-painted texture. Clear believable perspective, ordinary details, natural proportions. Quiet editorial composition and modest colors, designed to remain legible as a tiny book cover. No writing, no letters, no numbers, no logo, no border, no watermark. No existing anime characters, no copied IP. Avoid glossy plastic rendering, photorealism, elaborate glowing effects, floating symbols, repeated flowers, synthetic gradients, ornate frames, and AI-poster visual clutter. Reserve a calm, low-detail upper quarter for a book title to be added by application code, but fill it naturally with the scene rather than a blank text box. A small countryside railway platform in late afternoon. An original young traveler seen from behind, wearing a simple light shirt and carrying a dark shoulder bag, stands toward the lower right. Railway track and modest rural houses recede into the distance, pale peach sky and slate-blue shadows. Thoughtful coming-of-age atmosphere, restrained color, crisp clean drawn edges, no dramatic fantasy elements. Single scene."
+    },
+    {
+      "file": "src/assets/covers/bookshop.png",
+      "savedPath": "C:\\Users\\iris\\Documents\\Codex\\2026-11-27\\windows-1-6-5-react-ts\\work\\android-home\\writing-studio\\src\\assets\\covers\\bookshop.png",
+      "sha256": "4f7347f76e41cb1e940560ad276ee3bb182b518417b1f4c6fe702c4238b30a65",
+      "bytes": 3150962,
+      "prompt": "Use case: illustration-story. Asset type: a standalone front-cover illustration for a generic original light novel, vertical 2:3 portrait, full bleed. Japanese anime print-illustration aesthetic with deliberate fine ink drawing, flat cel-shaded forms and restrained hand-painted texture. Clear believable perspective, ordinary details, natural proportions. Quiet editorial composition and modest colors, designed to remain legible as a tiny book cover. No writing, no letters, no numbers, no logo, no border, no watermark. No existing anime characters, no copied IP. Avoid glossy plastic rendering, photorealism, elaborate glowing effects, floating symbols, repeated flowers, synthetic gradients, ornate frames, and AI-poster visual clutter. Reserve a calm, low-detail upper quarter for a book title to be added by application code, but fill it naturally with the scene rather than a blank text box. A quiet neighborhood secondhand bookshop on a Japanese side street after a light rain, viewed at street level. Modest wooden doorway and small clear book display, a plain parked bicycle at lower left, carefully drawn real architecture; overcast daylight with a subtle warm interior glow. Dusty terracotta, cream, desaturated teal, dark ink outlines. No readable storefront signs. No characters needed. Single believable scene."
+    }
+  ]
+}

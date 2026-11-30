@@ -1,0 +1,28 @@
+原项目书架网页移植 · 2026-11-25
+
+原仓库 https://github.com/kyougoto/Wenku8_Flutter
+固定版本 104ec2ee76d42e4cd1c14575e650ac44d2f20c9b
+
+移植对应关系
+lib/archive_shelf_geometry.dart → src/lib/archiveGeometry.ts 的 geometry。
+lib/archive_wave.dart 的 _WavePose → weight、origin、railY。
+lib/archive_wave.dart 的循环槽位、绘制顺序、反向命中检查 → ArchiveShelf.tsx。
+lib/archive_wave.dart 的 _centre/_step → 420ms Cubic(.2,1.06,.35,1) 和目标累计。
+lib/archive_scroll_simulation.dart → archiveGeometry.ts 的 scrollSimulation。
+
+原实现是 Flutter/Dart 的 Canvas 自绘，本版改用浏览器 Canvas 2D 绘制。
+投影参数、抽书权重、循环书列、完整书体绘制顺序、滚动吸附算法沿用上列固定版本。
+鼠标滚轮事件、React 状态通知、浏览器图片读取是网页适配代码。
+原生触觉反馈、Hero 转场、原版字体/书脊 UI/地面阴影没有移植。
+原项目不是 CSS 3D；本版立体书架不使用上一版的 CSS 六面模型。
+原版循环书列在只有两三本时也会以循环副本铺满两侧，这些副本不会写入书库。
+网页侧保留了本工具的75%展示窗口、左右渐隐和隐藏式左右按钮。
+
+许可证
+原仓库 LICENSE 为 GPL-2.0-or-later；NOTICE 声明组合发行采用 GPL v3。
+本次移植的对应代码与组合应用按 GPL-3.0-or-later 提供。
+原始 LICENSE、NOTICE 与完整 GPL-3.0.txt 原文均随附。
+本包未包含原项目 JNI 二进制、字体、语音组件或网络服务实现。
+
+源码包 writing-studio-source.zip 包含维护源码、构建脚本和上述固定版本原始参考文件。
+解压后 npm ci，再 npm run build，产物为 dist/index.html。

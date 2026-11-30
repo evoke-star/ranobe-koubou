@@ -1,2 +1,35 @@
-# ranobe-koubou
-RANOBE KOUBOU · 本地轻小说阅读与写作工具 · Iris Alice
+# Ranobe Koubou · ラノベ工房
+
+面向手机使用的本地阅读与写作工坊。在书架里整理读物，接着上次的进度阅读，也为自己的故事整理章节与设定。
+
+本页展示为真实手机尺寸浏览器截图；展示阅读使用用户指定的本地 EPUB，书籍与封面权利归各自权利人。写作页面使用单独的原创演示草稿。
+
+启动采用 EVA 风格代码动效，日文碎字、警示转场与工房猫落印组成开场；设置中可选择开场并重播导览。
+
+![手机上的代码启动动画：碎字与落印](docs/images/04-startup.png)
+
+书架按系列整理分卷，支持 TXT、EPUB 导入，也可从 ZIP 批量导入书籍。
+
+![手机书架、系列分卷与书籍导入界面](docs/images/01-library.png)
+
+阅读支持翻页和进度记录，可调整阅读设置，并使用离线词典查词。
+
+![手机阅读与阅读设置界面](docs/images/02-reading.png)
+
+写作时可以管理章节、角色、伏笔和版本，通过备份保存与恢复本机数据。AI 的使用立场是辅助分析与校对，详见 [AI_USAGE.md](AI_USAGE.md)。
+
+![手机写作台与章节管理界面](docs/images/03-writing.png)
+
+## 项目状态
+
+仓库正在整理中，目前先提供项目介绍与展示素材。程序源码和安装包将单独整理后提供；展示图片不是安装包或书籍下载入口。
+
+## 版权与发行许可
+
+Iris Alice 对其依法享有著作权的原创贡献保留版权。组合应用与立体书架移植代码按 **GPL-3.0-or-later** 提供，完整许可见 `LICENSE` / `GPL-3.0.txt`；上游版权与 `UPSTREAM_NOTICE.txt`、`UPSTREAM_NOTICE`、`UPSTREAM_LICENSE` 等声明继续保留。本署名不增加禁止商用、禁止修改或禁止再分发等限制。
+
+离线词库、依赖和图片等材料分别保留自己的权利及许可，见 `THIRD_PARTY_NOTICES.md`。当前开屏与演示素材未逐项完成公开发行权利核验，公开发布前须确认授权或替换。隐私说明见 `PRIVACY.md`；发行前工作见 `PUBLISHING.md`。
+
+本版整理书架、最近阅读、我的作品内部布局；AI 使用立场见 `AI_USAGE.md`，通用封面来源与完整提示词见 `COVER_ASSETS.json`。
+
+更多说明：[版权声明](COPYRIGHT.md) · [免责声明](DISCLAIMER.md) · [隐私说明](PRIVACY.md) · [AI 辅助工具说明](AI_USAGE.md)。
